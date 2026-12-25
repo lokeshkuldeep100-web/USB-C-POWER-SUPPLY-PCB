@@ -187,7 +187,7 @@ Open these files in a compatible EasyEDA environment to inspect or continue edit
 
 ## 🙌 Acknowledgements
 
-Designed in EasyEDA with Hack Club branding.
+Designed in EasyEDA 
 
 ---
 
