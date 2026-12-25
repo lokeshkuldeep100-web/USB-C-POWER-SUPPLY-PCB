@@ -37,7 +37,6 @@ This repository contains the PCB and schematic images, editable EasyEDA source f
 - 100nF bypass capacitors.
 - Power-indicator LED with a 1kΩ series resistor.
 - Four PCB mounting holes.
-- Custom PCB layout with Hack Club branding.
 - EasyEDA source and manufacturing files.
 
 ## 🖼️ Project Preview
