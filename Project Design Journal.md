@@ -13,7 +13,7 @@
 
 Created a new project named **`USB-C power supply`** in EasyEDA Pro. Organized the schematic canvas with clear labels for **USB-C (INPUT)**, **+5V (OUTPUT)**, and **MOUNTING HOLES**.
 
-![Schematic Design](journal images/1798280313887.png)
+![Project Image 3](https://raw.githubusercontent.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/main/journal%20images/1798280313887.png)
 
 ### Circuit & Component Breakdown:
 1. **Input Stage (USB-C):**
