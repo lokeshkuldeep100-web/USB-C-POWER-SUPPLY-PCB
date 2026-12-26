@@ -58,7 +58,7 @@ Converted the validated schematic into the PCB editor. All footprints were impor
 
 Positioned all components tightly within a compact, rounded-rectangle **Board Outline** and configured custom manufacturing design rules before routing.
 
-![Routed PCB Layout](images/1000759670.jpg)
+![Project Image 2](https://raw.githubusercontent.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/main/journal%20images/1798280311645.png)
 
 ### Key Actions:
 * **Mechanical Placement:** Positioned `MH1`–`MH4` symmetrically at the four corners of the board, `J1` on the left edge, `J2` on the right edge, and all SMD components (`C1`–`C3`, `R1`–`R3`, `LED1`) centrally between them.
@@ -81,7 +81,7 @@ Positioned all components tightly within a compact, rounded-rectangle **Board Ou
 
 Inspected the finished PCB in EasyEDA Pro's 3D viewer to confirm silkscreen legibility, component clearances, pad plating, and overall board finish.
 
-![3D PCB Render](images/1000759671.jpg)
+![Project Image 1](https://raw.githubusercontent.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/main/journal%20images/1798280309247.png)
 
 ### Board Specifications:
 * **Board Material:** FR-4
