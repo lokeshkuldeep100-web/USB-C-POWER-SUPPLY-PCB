@@ -43,8 +43,7 @@ Created a new project named **`USB-C power supply`** in EasyEDA Pro. Organized t
 
 Converted the validated schematic into the PCB editor. All footprints were imported onto the `Top Layer`, and the four `GND`-connected mounting holes (`MH1`–`MH4`) were grouped alongside the USB-C port (`J1`), screw terminal (`J2`), and SMD passives.
 
-![Initial PCB Placement](images/1000759669.jpg)
-
+![Project Image 4](https://raw.githubusercontent.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/main/journal%20images/1798280430887.png)
 ### Key Actions:
 * Switched workspace units to `mm` for precise mechanical alignment.
 * Grouped and staged `MH1`–`MH4` before moving them to the board corners.
