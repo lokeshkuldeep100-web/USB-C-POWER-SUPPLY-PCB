@@ -104,3 +104,10 @@ You can use these files to learn from the design, modify your own copy, or prepa
 
 This board is intended for a 5V supply. Before powering or manufacturing any version of it, check the schematic, component ratings, footprints and PCB connections carefully. The repository files are design references and should be reviewed before use.
 
+
+PCB Design Video
+
+Here are the videos showing the PCB design process:
+
+lapse link : https://lapse.hackclub.com/timelapse/nwyuBahhNEdv
+
