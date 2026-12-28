@@ -67,11 +67,18 @@ BOM means Bill of Materials. It is the parts list for the PCB. Depending on the 
 
 Use the BOM to check which parts are needed. Confirm the values and quantities against the latest schematic before ordering components.
 
+
+[Open manufacturing files](Manufacturing%20files/)
+
+
 ### 5. Pick and Place File
 
 The Pick and Place file lists component locations and rotations on the PCB. It is mainly used by automated assembly machines to place components.
 
 If you change component positions or rotations, export a new Pick and Place file from the updated PCB design.
+
+
+[Open manufacturing files](Manufacturing%20files/)
 
 ## How to Use These Files
 
