@@ -38,7 +38,7 @@ The USB Type-C connector is the 5V input. The CC pins use resistors, and capacit
 
 ### 1. Schematic File
 
-(https://github.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/blob/main/Images/SCH_USB-C%20power%20supply_1-schematic_2026-12-23.png?utm_source=chatgpt.com)
+![USB-C Power Supply Schematic](Images/SCH_USB-C%20power%20supply_1-schematic_2026-12-23.png)
 
 A schematic is the circuit drawing. It shows the electronic components and how they are connected.
 
