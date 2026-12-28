@@ -68,6 +68,8 @@ BOM means Bill of Materials. It is the parts list for the PCB. Depending on the 
 
 Use the BOM to check which parts are needed. Confirm the values and quantities against the latest schematic before ordering components.
 
+[![View BOM](https://img.shields.io/badge/View-BOM-blue)](https://github.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/blob/main/Manufacturing%20files/BOM_USB-C_Power_Supply.csv)
+
 
 [Open manufacturing files](Manufacturing%20files/)
 
