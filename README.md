@@ -96,12 +96,8 @@ You can use these files to learn from the design, modify your own copy, or prepa
 ## Software Used
 
 - EasyEDA Pro — circuit schematic and PCB design
-- GitHub — storing and sharing project files
 
 ## Important Note
 
 This board is intended for a 5V supply. Before powering or manufacturing any version of it, check the schematic, component ratings, footprints and PCB connections carefully. The repository files are design references and should be reviewed before use.
 
-## Repository
-
-[USB-C Power Supply PCB on GitHub](https://github.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB)
