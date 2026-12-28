@@ -43,7 +43,7 @@ A schematic is the circuit drawing. It shows the electronic components and how t
 
 Open the schematic in EasyEDA Pro to study the circuit. You can edit the circuit and change components or connections if you understand the design.
 
-[Open schematic source file](Source%20files/schematic.epro2)
+[Open schematic source file](Source%20files)
 
 ### 2. PCB Source File
 
