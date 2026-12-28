@@ -19,7 +19,6 @@ I have shared the design and manufacturing files in this repository so others ca
 ![PCB Layout](Images/PCB_PCB_2026-12-23.png)
 
 
-
 ## Components Used
 
 - USB Type-C connector
@@ -38,6 +37,8 @@ The USB Type-C connector is the 5V input. The CC pins use resistors, and capacit
 ## Project Files
 
 ### 1. Schematic File
+
+[Open BOM File](https://github.com/lokeshkuldeep100-web/USB-C-POWER-SUPPLY-PCB/blob/main/Manufacturing%20files/BOM_USB-C_Power_Supply.csv)
 
 A schematic is the circuit drawing. It shows the electronic components and how they are connected.
 
