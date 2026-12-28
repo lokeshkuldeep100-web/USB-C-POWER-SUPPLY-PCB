@@ -53,7 +53,7 @@ After placing the components, I worked on the PCB outline and routing.
 - Checked the board layout and connections.
 - Worked on the board markings.
 
-![3D PCB View](journal%20images/1798280309247.png)
+![PCB Component Placement](journal%20images/1798280311645.png)
 
 
 4. 3D View and Final Check
