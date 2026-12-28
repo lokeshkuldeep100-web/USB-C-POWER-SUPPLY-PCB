@@ -38,7 +38,7 @@ After completing the schematic, I moved to the PCB editor.
 
 I started arranging the components on the board. I placed the USB-C connector, terminal block and other components in suitable positions.
 
-![PCB Component Placement](journal%20images/1798280311645.png)
+![PCB Routing](journal%20images/1798280430887.png)
 
 
 3. PCB Layout and Routing
@@ -53,7 +53,8 @@ After placing the components, I worked on the PCB outline and routing.
 - Checked the board layout and connections.
 - Worked on the board markings.
 
-![PCB Routing](journal%20images/1798280430887.png)
+![3D PCB View](journal%20images/1798280309247.png)
+
 
 4. 3D View and Final Check
 
