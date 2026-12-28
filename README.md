@@ -52,7 +52,7 @@ The PCB source file contains the board layout, including the component positions
 
 Open it in EasyEDA Pro to view or edit the PCB. After making changes, check the footprints, clearances and connections before exporting manufacturing files.
 
-[Open PCB source file](Source%20files/PCB.epro2)
+[Open PCB source file](Source%20files)
 
 ### 3. Gerber Files
 
