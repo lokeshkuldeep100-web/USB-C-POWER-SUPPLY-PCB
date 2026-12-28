@@ -18,7 +18,7 @@ I have shared the design and manufacturing files in this repository so others ca
 
 ![PCB Layout](Images/PCB_PCB_2026-12-23.png)
 
-[View all project images](Images/)
+
 
 ## Components Used
 
